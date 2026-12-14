@@ -7,7 +7,9 @@ from dataframe1 import ventas
 df = ventas
 
 # 1. Primeras filas — ¿qué pinta tienen los datos?
+print("Desde aqui esta el Head del DataFrame")
 print(df.head())
+print("-" * 50)
 
 # 2. Forma — ¿cuántas filas y columnas?
 print(f"\nShape: {df.shape}")
